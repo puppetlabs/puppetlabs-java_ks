@@ -2,6 +2,8 @@
 
 UNSUPPORTED_PLATFORMS = [].freeze
 require 'singleton'
+require 'puppet'
+require 'puppet/util/package'
 
 class LitmusHelper
   include Singleton
@@ -195,9 +197,9 @@ RSpec.shared_context 'with common variables' do
       @keytool_path = "C:/Program Files/Java/jre-1.#{java_major}/bin/"
       @resource_path = "['C:/Program Files/Java/jre-1.#{java_major}/bin/']"
     when 'ubuntu'
-      @ensure_ks = 'present' if ['20.04', '22.04'].include?(os[:release])
+      @ensure_ks = 'present' if Puppet::Util::Package.versioncmp(os[:release], '20.04') >= 0
     when 'debian'
-      @ensure_ks = 'present' if os[:release].match?(%r{^11|12})
+      @ensure_ks = 'present' if Puppet::Util::Package.versioncmp(os[:release], '11') >= 0
     end
   end
 end
