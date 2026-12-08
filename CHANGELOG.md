@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v6.2.0](https://github.com/puppetlabs/puppetlabs-java_ks/tree/v6.2.0) - 2026-12-08
+
+[Full Changelog](https://github.com/puppetlabs/puppetlabs-java_ks/compare/v6.1.0...v6.2.0)
+
+### Added
+
+- (CAT-2124) Add support for Ubuntu 24 [#463](https://github.com/puppetlabs/puppetlabs-java_ks/pull/463) ([skyamgarp](https://github.com/skyamgarp))
+
+### Fixed
+
+- Create the temporary PKCS12 with FIPS-approved algorithms [#483](https://github.com/puppetlabs/puppetlabs-java_ks/pull/483) ([miharp](https://github.com/miharp))
+
 ## [v6.1.0](https://github.com/puppetlabs/puppetlabs-java_ks/tree/v6.1.0) - 2026-09-23
 
 [Full Changelog](https://github.com/puppetlabs/puppetlabs-java_ks/compare/v6.0.0...v6.1.0)
